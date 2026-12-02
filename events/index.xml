@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Events on RLadies+ Global</title><link>https://rladies.org/events/</link><description>Upcoming RLadies+ events worldwide</description><generator>Hugo 0.157.0</generator><language>en</language><lastBuildDate>Tue, 01 Dec 2026 12:59:19 +0000</lastBuildDate><atom:link href="https://rladies.org/events/index.xml" rel="self" type="application/rss+xml"/><item><title>Advent of Code Sharing Session - R-Ladies PDX</title><link>https://www.meetup.com/rladies-pdx/events/317475568/</link><pubDate>Tue, 15 Dec 2026 01:00:00 +0000</pubDate><guid>https://www.meetup.com/rladies-pdx/events/317475568/</guid><description><![CDATA[<p><strong>Chapter:</strong> R-Ladies PDX</p>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Events on RLadies+ Global</title><link>https://rladies.org/events/</link><description>Upcoming RLadies+ events worldwide</description><generator>Hugo 0.157.0</generator><language>en</language><lastBuildDate>Wed, 02 Dec 2026 01:10:09 +0000</lastBuildDate><atom:link href="https://rladies.org/events/index.xml" rel="self" type="application/rss+xml"/><item><title>Advent of Code Sharing Session - R-Ladies PDX</title><link>https://www.meetup.com/rladies-pdx/events/317475568/</link><pubDate>Tue, 15 Dec 2026 01:00:00 +0000</pubDate><guid>https://www.meetup.com/rladies-pdx/events/317475568/</guid><description><![CDATA[<p><strong>Chapter:</strong> R-Ladies PDX</p>
         <p><strong>When:</strong> Tuesday, December 15, 2026 at 1:00 AM UTC</p>
         <p><strong>Where:</strong> Lucky Labrador Public House</p>
         <p><strong>Attendees:</strong> 6 going</p>
@@ -11,7 +11,7 @@ Many of us have never participated in Advent of Code before, so some things to k
         <p><a href="https://www.meetup.com/rladies-pdx/events/317475568/">View event details</a></p>]]></description><author>noreply@rladies.org (R-Ladies PDX)</author><category>R-Ladies PDX</category></item><item><title>¿La IA puede ser mi Amix?: Mitos y realidades sobre IA - R-Ladies Xalapa</title><link>https://www.meetup.com/rladies-xalapa/events/317309474/</link><pubDate>Sat, 05 Dec 2026 23:00:00 +0000</pubDate><guid>https://www.meetup.com/rladies-xalapa/events/317309474/</guid><description><![CDATA[<p><strong>Chapter:</strong> R-Ladies Xalapa</p>
         <p><strong>When:</strong> Saturday, December 5, 2026 at 11:00 PM UTC</p>
         <p><strong>Where:</strong> R-Ladies Xalapa</p>
-        <p><strong>Attendees:</strong> 6 going</p>
+        <p><strong>Attendees:</strong> 7 going</p>
         <p>**¿La IA puede ser mi Amix?: Mitos y realidades sobre IA**
 
 En México el uso de dispositivos inteligentes conectados a internet o a una red local creció 3.1 puntos porcentuales entre 2024 y 2025. Es decir que actualmente, se estima que de la población mexicana el 86.1% es usuaria de internet. Y muchos de estos usuarios aceptan términos y condiciones de diversas redes sociales para poder mirar un vídeo o leer algo… si te has preguntado qué se hace con la información que se genera día a día dadas esas interacciones ¡esta sesión de RLadies&#43; es para ti! ¿La IA va a reemplazar empleos? ¿De verdad se gasta tanta agua por pedirle a un agente de IA una foto estilo caricatura?
@@ -55,46 +55,9 @@ Suivi d&#39;un échange autour d&#39;un verre au marché des jacobins : [16 Rue 
         <p><a href="https://www.meetup.com/rladies-limoges/events/316973463/">View event details</a></p>]]></description><author>noreply@rladies.org (R-Ladies Limoges)</author><category>R-Ladies Limoges</category></item><item><title>Hacking GenAI usage amongst Hackathon goers in a Hackathon (aka Hack-ception) - R-Ladies Philly</title><link>https://www.meetup.com/rladies-philly/events/317373503/</link><pubDate>Wed, 02 Dec 2026 17:00:00 +0000</pubDate><guid>https://www.meetup.com/rladies-philly/events/317373503/</guid><description><![CDATA[<p><strong>Chapter:</strong> R-Ladies Philly</p>
         <p><strong>When:</strong> Wednesday, December 2, 2026 at 5:00 PM UTC</p>
         <p><strong>Where:</strong> Online event</p>
-        <p><strong>Attendees:</strong> 10 going</p>
+        <p><strong>Attendees:</strong> 12 going</p>
         <p>Hackathons have always been a place of chaos, trials, and big dreams. Even more so, it has been proven time and again to be a fantastic tool for learning through implementation. How has this changed with the rapid increase in using AI? What does cross-checking and validation of a generated output look like? Using R for data analysis, we studied how, when, and why participants used generative AI tools in their projects at the BioIT hackathon earlier this year. This talk shares what we observed and learned.</p>
-        <p><a href="https://www.meetup.com/rladies-philly/events/317373503/">View event details</a></p>]]></description><author>noreply@rladies.org (R-Ladies Philly)</author><category>R-Ladies Philly</category></item><item><title>set.seed(2027): R, IA y comunidad para construir lo que viene - R-Ladies Buenos Aires</title><link>https://www.meetup.com/rladies-buenos-aires/events/317459437/</link><pubDate>Tue, 01 Dec 2026 21:00:00 +0000</pubDate><guid>https://www.meetup.com/rladies-buenos-aires/events/317459437/</guid><description><![CDATA[<p><strong>Chapter:</strong> R-Ladies Buenos Aires</p>
-        <p><strong>When:</strong> Tuesday, December 1, 2026 at 9:00 PM UTC</p>
-        <p><strong>Attendees:</strong> 13 going</p>
-        <p>¿Y si terminamos el año compartiendo ideas, conectando comunidades y explorando nuevas formas de programar?
-
-Te invitamos a un encuentro presencial de RLadies Buenos Aires, R en Buenos Aires y el Núcleo de Innovación Social (NIS) para conocer nuestras iniciativas, descubrir oportunidades de participación y conversar sobre el impacto de la inteligencia artificial generativa en la ciencia de datos y la investigación.
-
-La actividad contará con una charla central de María Nanton, especialista en Data Mining y científica de datos, sobre inteligencia artificial generativa y vibe coding en investigación y desarrollo, con aplicaciones en el ecosistema R.
-
-La IA generativa está transformando la manera en que desarrollamos software, analizamos datos y construimos herramientas. Pero, además de las posibilidades que abre, también plantea preguntas sobre la calidad del código, el manejo de información sensible y la sostenibilidad de las soluciones que generamos.
-
-A lo largo del encuentro vas a:
-
-* Conocer las comunidades de R y el NIS: qué hacemos, cómo participar y qué oportunidades existen para aprender, colaborar y contribuir a proyectos.
-* Explorar nuevas formas de desarrollar soluciones: descubrir qué es el vibe coding y cómo la IA generativa puede integrarse en procesos de investigación, análisis de datos y desarrollo de aplicaciones.
-* Reflexionar sobre los desafíos de estas tecnologías: conversar sobre datos sensibles, calidad del software, autonomía tecnológica, reproducibilidad y sostenibilidad.
-
-La idea es que te lleves nuevas preguntas, ideas para explorar y contactos para seguir aprendiendo y construyendo en comunidad.
-
-💜 No necesitás ser especialista ni traer una computadora. La charla es introductoria y está abierta a personas de distintos ámbitos y niveles de experiencia, incluso si todavía no trabajás con R.
-
-Además, habrá un espacio de intercambio para conocernos, compartir experiencias y pensar posibles colaboraciones.
-
-Arma tu 2027 con la comunidad. Cerramos el año conectando iniciativas y empezamos a imaginar qué queremos construir juntos.
-
-📅 Fecha: martes 1 de diciembre de 2026
-🕕 Horario: 18:00 a 20:00 h
-📍 Modalidad: presencial
-📌 Lugar: UMET (Aula Magna)
-🎚️ Nivel: Introductorio (con algo de curiosidad alcanza)
-✅Requisitos: Ganas de encontrarte con la comunidad 😉
-
-**Organizan**
-
-* RLadies Buenos Aires
-* R en Buenos Aires
-* Núcleo de Innovación Social (NIS)</p>
-        <p><a href="https://www.meetup.com/rladies-buenos-aires/events/317459437/">View event details</a></p>]]></description><author>noreply@rladies.org (R-Ladies Buenos Aires)</author><category>R-Ladies Buenos Aires</category></item><item><title>Developing your data visualisation skills in ggplot2 - R-Ladies Abuja</title><link>https://www.meetup.com/rladies-abuja/events/317123277/</link><pubDate>Wed, 20 Jan 2027 16:00:00 +0000</pubDate><guid>https://www.meetup.com/rladies-abuja/events/317123277/</guid><description><![CDATA[<p><strong>Chapter:</strong> R-Ladies Abuja</p>
+        <p><a href="https://www.meetup.com/rladies-philly/events/317373503/">View event details</a></p>]]></description><author>noreply@rladies.org (R-Ladies Philly)</author><category>R-Ladies Philly</category></item><item><title>Developing your data visualisation skills in ggplot2 - R-Ladies Abuja</title><link>https://www.meetup.com/rladies-abuja/events/317123277/</link><pubDate>Wed, 20 Jan 2027 16:00:00 +0000</pubDate><guid>https://www.meetup.com/rladies-abuja/events/317123277/</guid><description><![CDATA[<p><strong>Chapter:</strong> R-Ladies Abuja</p>
         <p><strong>When:</strong> Wednesday, January 20, 2027 at 4:00 PM UTC</p>
         <p><strong>Attendees:</strong> 9 going</p>
         <p>In this session, we’ll be working through the process of developing a visualisation in ggplot2. We’ll start with a brand new dataset and create some exploratory plots; sketch out some ideas and decide what we want to communicate; build a basic plot in ggplot2; and then refine our chart to create something that’s artistic and aesthetic, yet effective. Some basic knowledge of the tidyverse will be helpful, but all of the code in this session will be explained and made available afterwards.</p>
