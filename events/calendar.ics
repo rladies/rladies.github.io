@@ -7,7 +7,20 @@ X-WR-CALNAME:RLadies+ Global Events
 X-WR-TIMEZONE:UTC
 X-WR-CALDESC:Upcoming RLadies+ events worldwideBEGIN:VEVENT
 UID:noreply@rladies.org
-DTSTAMP:20261202T130139Z
+DTSTAMP:20261203T011403Z
+DTSTART:20261219T170000Z
+DTEND:20261219T210000Z
+SUMMARY:6º Meetup Virtual R_Ladies Salvador - R-Ladies Salvador
+DESCRIPTION:Olá, pessoal! 🌐💜\n\n📣 Participe do Minicurso de Introdução ao R! 📊\n\nVocê está pronto para dar os primeiros passos no emocionante mundo da análise de dados? O Minicurso de Introdução ao R é a sua oportunidade perfeita para começar 💜\n\n🌐 Introdução ao R: Descubra por que o R é uma das linguagens mais poderosas para análise de dados. Aprenda a instalar, configurar e começar a usar o R para resolver problemas reais.\n\n📈 Manipulação de Dados: Dominar a manipulação de dados é fundamental para qualquer analista de dados. Neste minicurso, você aprenderá técnicas essenciais para importar, limpar e transformar dados de forma eficaz utilizando o #tidyverse.\n\n🗓️ Quando: 19/12/2026 das 14h00 às 18h00\n\n📍 **Faça sua inscrição no link a seguir!** 😉\n\n**[Link inscrição](https://forms.gle/gbnDbktg1ZdmG8vWA)**\n\nProjeto de Extensão: Diversidade de gênero no aprendizado do R\n\n🎓 Tainara Vitória é estudante do Bacharelado em Estatística da Universidade Federal da Bahia (UFBA) e atua como Diretora-Geral da Liga de Inteligência Artificial e Otimização da UFBA. Ela também integra a Diretoria Executiva da StatWeek, contribuindo para iniciativas de valorização, divulgação e fortalecimento da Estatística e de suas aplicações.\n\n💡 Não é necessário experiência anterior em programação ou análise de dados. Este minicurso é perfeito para iniciantes!\n\n🚀 Prepare-se para decolar em sua jornada de análise de dados com o R!\n\n📝 Inscrições abertas agora. Vagas limitadas! Garanta o seu lugar. Acesse o [link de inscrição](https://forms.gle/gbnDbktg1ZdmG8vWA).\n\nNão perca esta oportunidade de adquirir habilidades valiosas em análise de dados com R. Junte-se a nós e comece a transformar dados em insights!\n.\n.\n.\n.\n#rladies\n#rladiessalvador\n#rladiesglobal\n#rstat\n#ggplot2\n#juntassomosmaisfortes\n#mulheresnaciencia\n#mulheresnaestatistica\n#mulheresnacomputação\n#programação\n#science\n#datascience\n#cienciadedados\n#estatistica\n#informatica\n#womanpower\n#Shiny
+LOCATION:Online event
+URL:https://www.meetup.com/rladies-salvador/events/317595663/
+ORGANIZER;CN=R-Ladies Salvador:mailto:info@rladies.org
+CATEGORIES:RLadies+,R-Ladies Salvador
+STATUS:CONFIRMED
+SEQUENCE:0
+END:VEVENTBEGIN:VEVENT
+UID:noreply@rladies.org
+DTSTAMP:20261203T011403Z
 DTSTART:20261215T010000Z
 DTEND:20261215T030000Z
 SUMMARY:Advent of Code Sharing Session - R-Ladies PDX
@@ -20,7 +33,7 @@ STATUS:CONFIRMED
 SEQUENCE:0
 END:VEVENTBEGIN:VEVENT
 UID:noreply@rladies.org
-DTSTAMP:20261202T130139Z
+DTSTAMP:20261203T011403Z
 DTSTART:20261205T230000Z
 DTEND:20261206T010000Z
 SUMMARY:¿La IA puede ser mi Amix?: Mitos y realidades sobre IA - R-Ladies Xalapa
@@ -33,7 +46,7 @@ STATUS:CONFIRMED
 SEQUENCE:0
 END:VEVENTBEGIN:VEVENT
 UID:noreply@rladies.org
-DTSTAMP:20261202T130139Z
+DTSTAMP:20261203T011403Z
 DTSTART:20261204T160000Z
 DTEND:20261204T180000Z
 SUMMARY:Coder en SHS à l'heure de l'IA : quels parcours et quels tournants ? - R-Ladies Limoges
@@ -46,20 +59,7 @@ STATUS:CONFIRMED
 SEQUENCE:0
 END:VEVENTBEGIN:VEVENT
 UID:noreply@rladies.org
-DTSTAMP:20261202T130139Z
-DTSTART:20261202T170000Z
-DTEND:20261202T180000Z
-SUMMARY:Hacking GenAI usage amongst Hackathon goers in a Hackathon (aka Hack-ception) - R-Ladies Philly
-DESCRIPTION:Hackathons have always been a place of chaos, trials, and big dreams. Even more so, it has been proven time and again to be a fantastic tool for learning through implementation. How has this changed with the rapid increase in using AI? What does cross-checking and validation of a generated output look like? Using R for data analysis, we studied how, when, and why participants used generative AI tools in their projects at the BioIT hackathon earlier this year. This talk shares what we observed and learned.
-LOCATION:Online event
-URL:https://www.meetup.com/rladies-philly/events/317373503/
-ORGANIZER;CN=R-Ladies Philly:mailto:info@rladies.org
-CATEGORIES:RLadies+,R-Ladies Philly
-STATUS:CONFIRMED
-SEQUENCE:0
-END:VEVENTBEGIN:VEVENT
-UID:noreply@rladies.org
-DTSTAMP:20261202T130139Z
+DTSTAMP:20261203T011403Z
 DTSTART:20270120T160000Z
 DTEND:20270120T173000Z
 SUMMARY:Developing your data visualisation skills in ggplot2 - R-Ladies Abuja

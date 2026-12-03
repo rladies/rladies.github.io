@@ -1,4 +1,56 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Events on RLadies+ Global</title><link>https://rladies.org/events/</link><description>Upcoming RLadies+ events worldwide</description><generator>Hugo 0.157.0</generator><language>en</language><lastBuildDate>Wed, 02 Dec 2026 13:01:40 +0000</lastBuildDate><atom:link href="https://rladies.org/events/index.xml" rel="self" type="application/rss+xml"/><item><title>Advent of Code Sharing Session - R-Ladies PDX</title><link>https://www.meetup.com/rladies-pdx/events/317475568/</link><pubDate>Tue, 15 Dec 2026 01:00:00 +0000</pubDate><guid>https://www.meetup.com/rladies-pdx/events/317475568/</guid><description><![CDATA[<p><strong>Chapter:</strong> R-Ladies PDX</p>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Events on RLadies+ Global</title><link>https://rladies.org/events/</link><description>Upcoming RLadies+ events worldwide</description><generator>Hugo 0.157.0</generator><language>en</language><lastBuildDate>Thu, 03 Dec 2026 01:14:04 +0000</lastBuildDate><atom:link href="https://rladies.org/events/index.xml" rel="self" type="application/rss+xml"/><item><title>6º Meetup Virtual R_Ladies Salvador - R-Ladies Salvador</title><link>https://www.meetup.com/rladies-salvador/events/317595663/</link><pubDate>Sat, 19 Dec 2026 17:00:00 +0000</pubDate><guid>https://www.meetup.com/rladies-salvador/events/317595663/</guid><description><![CDATA[<p><strong>Chapter:</strong> R-Ladies Salvador</p>
+        <p><strong>When:</strong> Saturday, December 19, 2026 at 5:00 PM UTC</p>
+        <p><strong>Where:</strong> Online event</p>
+        <p><strong>Attendees:</strong> 4 going</p>
+        <p>Olá, pessoal! 🌐💜
+
+📣 Participe do Minicurso de Introdução ao R! 📊
+
+Você está pronto para dar os primeiros passos no emocionante mundo da análise de dados? O Minicurso de Introdução ao R é a sua oportunidade perfeita para começar 💜
+
+🌐 Introdução ao R: Descubra por que o R é uma das linguagens mais poderosas para análise de dados. Aprenda a instalar, configurar e começar a usar o R para resolver problemas reais.
+
+📈 Manipulação de Dados: Dominar a manipulação de dados é fundamental para qualquer analista de dados. Neste minicurso, você aprenderá técnicas essenciais para importar, limpar e transformar dados de forma eficaz utilizando o #tidyverse.
+
+🗓️ Quando: 19/12/2026 das 14h00 às 18h00
+
+📍 **Faça sua inscrição no link a seguir!** 😉
+
+**[Link inscrição](https://forms.gle/gbnDbktg1ZdmG8vWA)**
+
+Projeto de Extensão: Diversidade de gênero no aprendizado do R
+
+🎓 Tainara Vitória é estudante do Bacharelado em Estatística da Universidade Federal da Bahia (UFBA) e atua como Diretora-Geral da Liga de Inteligência Artificial e Otimização da UFBA. Ela também integra a Diretoria Executiva da StatWeek, contribuindo para iniciativas de valorização, divulgação e fortalecimento da Estatística e de suas aplicações.
+
+💡 Não é necessário experiência anterior em programação ou análise de dados. Este minicurso é perfeito para iniciantes!
+
+🚀 Prepare-se para decolar em sua jornada de análise de dados com o R!
+
+📝 Inscrições abertas agora. Vagas limitadas! Garanta o seu lugar. Acesse o [link de inscrição](https://forms.gle/gbnDbktg1ZdmG8vWA).
+
+Não perca esta oportunidade de adquirir habilidades valiosas em análise de dados com R. Junte-se a nós e comece a transformar dados em insights!
+.
+.
+.
+.
+#rladies
+#rladiessalvador
+#rladiesglobal
+#rstat
+#ggplot2
+#juntassomosmaisfortes
+#mulheresnaciencia
+#mulheresnaestatistica
+#mulheresnacomputação
+#programação
+#science
+#datascience
+#cienciadedados
+#estatistica
+#informatica
+#womanpower
+#Shiny</p>
+        <p><a href="https://www.meetup.com/rladies-salvador/events/317595663/">View event details</a></p>]]></description><author>noreply@rladies.org (R-Ladies Salvador)</author><category>R-Ladies Salvador</category></item><item><title>Advent of Code Sharing Session - R-Ladies PDX</title><link>https://www.meetup.com/rladies-pdx/events/317475568/</link><pubDate>Tue, 15 Dec 2026 01:00:00 +0000</pubDate><guid>https://www.meetup.com/rladies-pdx/events/317475568/</guid><description><![CDATA[<p><strong>Chapter:</strong> R-Ladies PDX</p>
         <p><strong>When:</strong> Tuesday, December 15, 2026 at 1:00 AM UTC</p>
         <p><strong>Where:</strong> Lucky Labrador Public House</p>
         <p><strong>Attendees:</strong> 7 going</p>
@@ -52,12 +104,7 @@ Lieu : salle de formation BU droit, Limoges (rez de jardin).
 Pour nous suivre en ligne : https://bbb.unilim.fr/b/rooms/4qc-idv-2v3-3rd/join
 
 Suivi d&#39;un échange autour d&#39;un verre au marché des jacobins : [16 Rue des Sœurs de la Rivière, 87000 Limoges](https://www.google.com/maps/place//data=!4m2!3m1!1s0x47f93512c98217f3:0x3fe6393af63e999d?sa=X&amp;ved=1t:8290&amp;ictx=111)</p>
-        <p><a href="https://www.meetup.com/rladies-limoges/events/316973463/">View event details</a></p>]]></description><author>noreply@rladies.org (R-Ladies Limoges)</author><category>R-Ladies Limoges</category></item><item><title>Hacking GenAI usage amongst Hackathon goers in a Hackathon (aka Hack-ception) - R-Ladies Philly</title><link>https://www.meetup.com/rladies-philly/events/317373503/</link><pubDate>Wed, 02 Dec 2026 17:00:00 +0000</pubDate><guid>https://www.meetup.com/rladies-philly/events/317373503/</guid><description><![CDATA[<p><strong>Chapter:</strong> R-Ladies Philly</p>
-        <p><strong>When:</strong> Wednesday, December 2, 2026 at 5:00 PM UTC</p>
-        <p><strong>Where:</strong> Online event</p>
-        <p><strong>Attendees:</strong> 12 going</p>
-        <p>Hackathons have always been a place of chaos, trials, and big dreams. Even more so, it has been proven time and again to be a fantastic tool for learning through implementation. How has this changed with the rapid increase in using AI? What does cross-checking and validation of a generated output look like? Using R for data analysis, we studied how, when, and why participants used generative AI tools in their projects at the BioIT hackathon earlier this year. This talk shares what we observed and learned.</p>
-        <p><a href="https://www.meetup.com/rladies-philly/events/317373503/">View event details</a></p>]]></description><author>noreply@rladies.org (R-Ladies Philly)</author><category>R-Ladies Philly</category></item><item><title>Developing your data visualisation skills in ggplot2 - R-Ladies Abuja</title><link>https://www.meetup.com/rladies-abuja/events/317123277/</link><pubDate>Wed, 20 Jan 2027 16:00:00 +0000</pubDate><guid>https://www.meetup.com/rladies-abuja/events/317123277/</guid><description><![CDATA[<p><strong>Chapter:</strong> R-Ladies Abuja</p>
+        <p><a href="https://www.meetup.com/rladies-limoges/events/316973463/">View event details</a></p>]]></description><author>noreply@rladies.org (R-Ladies Limoges)</author><category>R-Ladies Limoges</category></item><item><title>Developing your data visualisation skills in ggplot2 - R-Ladies Abuja</title><link>https://www.meetup.com/rladies-abuja/events/317123277/</link><pubDate>Wed, 20 Jan 2027 16:00:00 +0000</pubDate><guid>https://www.meetup.com/rladies-abuja/events/317123277/</guid><description><![CDATA[<p><strong>Chapter:</strong> R-Ladies Abuja</p>
         <p><strong>When:</strong> Wednesday, January 20, 2027 at 4:00 PM UTC</p>
         <p><strong>Attendees:</strong> 9 going</p>
         <p>In this session, we’ll be working through the process of developing a visualisation in ggplot2. We’ll start with a brand new dataset and create some exploratory plots; sketch out some ideas and decide what we want to communicate; build a basic plot in ggplot2; and then refine our chart to create something that’s artistic and aesthetic, yet effective. Some basic knowledge of the tidyverse will be helpful, but all of the code in this session will be explained and made available afterwards.</p>
