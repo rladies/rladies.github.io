@@ -7,7 +7,7 @@ X-WR-CALNAME:RLadies+ Global Events
 X-WR-TIMEZONE:UTC
 X-WR-CALDESC:Upcoming RLadies+ events worldwideBEGIN:VEVENT
 UID:noreply@rladies.org
-DTSTAMP:20261203T130100Z
+DTSTAMP:20261204T012628Z
 DTSTART:20261219T170000Z
 DTEND:20261219T210000Z
 SUMMARY:6º Meetup Virtual R_Ladies Salvador - R-Ladies Salvador
@@ -20,7 +20,20 @@ STATUS:CONFIRMED
 SEQUENCE:0
 END:VEVENTBEGIN:VEVENT
 UID:noreply@rladies.org
-DTSTAMP:20261203T130100Z
+DTSTAMP:20261204T012628Z
+DTSTART:20261215T223000Z
+DTEND:20261216T003000Z
+SUMMARY:RLadies Albany Holiday Happy Hour - RLadies+ Albany
+DESCRIPTION:Wrap up the year with R-Ladies Albany! Join us for a casual holiday happy hour at Common Roots in Albany. No laptops, slides or code required, just good company and conversation.\nCome early to settle in, grab a drink and swap stories about your year in R, from the project you're proudest of to the error message that haunted you. **Trivia starts at 6:30 if there is interest.** No trivia expertise needed, and it's an easy way to get to know each other.\nAll experience levels are welcome, whether you've been writing R for years, just installed it or are simply curious. New faces are especially encouraged, so come say hello!\nFood and drinks are available for purchase. RSVP so we know how many to expect.
+LOCATION:Common Roots Albany Outpost, 19 Quackenbush Square, Albany, NY 12207, USA, Albany, UNITED STATES OF AMERICA
+URL:https://www.meetup.com/rladies-albany-ny/events/317686626/
+ORGANIZER;CN=RLadies+ Albany:mailto:info@rladies.org
+CATEGORIES:RLadies+,RLadies+ Albany
+STATUS:CONFIRMED
+SEQUENCE:0
+END:VEVENTBEGIN:VEVENT
+UID:noreply@rladies.org
+DTSTAMP:20261204T012628Z
 DTSTART:20261215T010000Z
 DTEND:20261215T030000Z
 SUMMARY:Advent of Code Sharing Session - R-Ladies PDX
@@ -33,7 +46,7 @@ STATUS:CONFIRMED
 SEQUENCE:0
 END:VEVENTBEGIN:VEVENT
 UID:noreply@rladies.org
-DTSTAMP:20261203T130100Z
+DTSTAMP:20261204T012628Z
 DTSTART:20261205T230000Z
 DTEND:20261206T010000Z
 SUMMARY:¿La IA puede ser mi Amix?: Mitos y realidades sobre IA - R-Ladies Xalapa
@@ -46,7 +59,7 @@ STATUS:CONFIRMED
 SEQUENCE:0
 END:VEVENTBEGIN:VEVENT
 UID:noreply@rladies.org
-DTSTAMP:20261203T130100Z
+DTSTAMP:20261204T012628Z
 DTSTART:20261204T160000Z
 DTEND:20261204T180000Z
 SUMMARY:Coder en SHS à l'heure de l'IA : quels parcours et quels tournants ? - R-Ladies Limoges
@@ -59,7 +72,7 @@ STATUS:CONFIRMED
 SEQUENCE:0
 END:VEVENTBEGIN:VEVENT
 UID:noreply@rladies.org
-DTSTAMP:20261203T130100Z
+DTSTAMP:20261204T012628Z
 DTSTART:20270120T160000Z
 DTEND:20270120T173000Z
 SUMMARY:Developing your data visualisation skills in ggplot2 - R-Ladies Abuja
