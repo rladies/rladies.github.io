@@ -7,7 +7,7 @@ X-WR-CALNAME:RLadies+ Global Events
 X-WR-TIMEZONE:UTC
 X-WR-CALDESC:Upcoming RLadies+ events worldwideBEGIN:VEVENT
 UID:noreply@rladies.org
-DTSTAMP:20261204T125030Z
+DTSTAMP:20261205T005814Z
 DTSTART:20261219T170000Z
 DTEND:20261219T210000Z
 SUMMARY:6º Meetup Virtual R_Ladies Salvador - R-Ladies Salvador
@@ -20,7 +20,20 @@ STATUS:CONFIRMED
 SEQUENCE:0
 END:VEVENTBEGIN:VEVENT
 UID:noreply@rladies.org
-DTSTAMP:20261204T125030Z
+DTSTAMP:20261205T005814Z
+DTSTART:20261216T160000Z
+DTEND:20261216T170000Z
+SUMMARY:Winter Get-together with RLadies+ - RLadies+ Vienna
+DESCRIPTION:For our last event of the year, we warmly invite you to a community meetup at the Art Advent Christmas Market. We look forward to catching up with our members, meeting new faces, and celebrating the festive season together with a warm drink!\n\nAs we promote diversity and inclusion in the R community, we welcome all gender identities and all skill levels in R to our events!\n\n**Date and Time**\n16 Dec 2026 (Wed), 17:00–18:00\n\n**Location**\nArt Advent Christmas Market\nKarlsplatz, 1040 Vienna\n\nWe will share the exact meeting point (near the market) when it is closer to the event. If you join after 17:00 on that day, feel free to drop a message in the event chat and we will help you find us.
+LOCATION:ART ADVENT Christmas Market, Karlsplatz 13, 1040 Wien, Austria, Wien, AUSTRIA
+URL:https://www.meetup.com/rladies-vienna/events/317703666/
+ORGANIZER;CN=RLadies+ Vienna:mailto:info@rladies.org
+CATEGORIES:RLadies+,RLadies+ Vienna
+STATUS:CONFIRMED
+SEQUENCE:0
+END:VEVENTBEGIN:VEVENT
+UID:noreply@rladies.org
+DTSTAMP:20261205T005814Z
 DTSTART:20261215T223000Z
 DTEND:20261216T003000Z
 SUMMARY:RLadies Albany Holiday Happy Hour - RLadies+ Albany
@@ -33,7 +46,7 @@ STATUS:CONFIRMED
 SEQUENCE:0
 END:VEVENTBEGIN:VEVENT
 UID:noreply@rladies.org
-DTSTAMP:20261204T125030Z
+DTSTAMP:20261205T005814Z
 DTSTART:20261215T010000Z
 DTEND:20261215T030000Z
 SUMMARY:Advent of Code Sharing Session - R-Ladies PDX
@@ -46,7 +59,7 @@ STATUS:CONFIRMED
 SEQUENCE:0
 END:VEVENTBEGIN:VEVENT
 UID:noreply@rladies.org
-DTSTAMP:20261204T125030Z
+DTSTAMP:20261205T005814Z
 DTSTART:20261205T230000Z
 DTEND:20261206T010000Z
 SUMMARY:¿La IA puede ser mi Amix?: Mitos y realidades sobre IA - R-Ladies Xalapa
@@ -59,20 +72,7 @@ STATUS:CONFIRMED
 SEQUENCE:0
 END:VEVENTBEGIN:VEVENT
 UID:noreply@rladies.org
-DTSTAMP:20261204T125030Z
-DTSTART:20261204T160000Z
-DTEND:20261204T180000Z
-SUMMARY:Coder en SHS à l'heure de l'IA : quels parcours et quels tournants ? - R-Ladies Limoges
-DESCRIPTION:Le thème de cette séance sera le suivant :\n\n**"Coder sous R en SHS : transmission d'un apprentissage de R en mutation"**\n\nTable ronde et échanges avec le public.\n\nAnimatrices : Dina Santos Araujo & Maelle Amand\n\nDate : vendredi 4 décembre 2026 de 17:00-18:30\n\nLieu : salle de formation BU droit, Limoges (rez de jardin).\n\nPour nous suivre en ligne : https://bbb.unilim.fr/b/rooms/4qc-idv-2v3-3rd/join\n\nSuivi d'un échange autour d'un verre au marché des jacobins : [16 Rue des Sœurs de la Rivière, 87000 Limoges](https://www.google.com/maps/place//data=!4m2!3m1!1s0x47f93512c98217f3:0x3fe6393af63e999d?sa=X&ved=1t:8290&ictx=111)
-LOCATION:BU Droit et Sciences Economiques, 5 Rue Félix Eboué, 87000 Limoges, France, Limoges, FRANCE
-URL:https://www.meetup.com/rladies-limoges/events/316973463/
-ORGANIZER;CN=R-Ladies Limoges:mailto:info@rladies.org
-CATEGORIES:RLadies+,R-Ladies Limoges
-STATUS:CONFIRMED
-SEQUENCE:0
-END:VEVENTBEGIN:VEVENT
-UID:noreply@rladies.org
-DTSTAMP:20261204T125030Z
+DTSTAMP:20261205T005814Z
 DTSTART:20270120T160000Z
 DTEND:20270120T173000Z
 SUMMARY:Developing your data visualisation skills in ggplot2 - R-Ladies Abuja
