@@ -11,10 +11,18 @@ jobs:
   assign:
     runs-on: ubuntu-latest
     steps:
+      - name: Generate app token
+        id: app-token
+        uses: actions/create-github-app-token@v3
+        with:
+          app-id: ${{ secrets.JINX_APP_ID }}
+          private-key: ${{ secrets.JINX_PRIVATE_KEY }}
+          owner: rladies
+
       - name: Assign a website team member
         uses: pozil/auto-assign-issue@v4
         with:
-          repo-token: ${{ secrets.ADMIN_TOKEN }}
+          repo-token: ${{ steps.app-token.outputs.token }}
           teams: website
           numOfAssigneesPerTeam: 1
           allowSelfAssign: true
