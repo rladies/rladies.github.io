@@ -7,7 +7,7 @@ X-WR-CALNAME:RLadies+ Global Events
 X-WR-TIMEZONE:UTC
 X-WR-CALDESC:Upcoming RLadies+ events worldwideBEGIN:VEVENT
 UID:noreply@rladies.org
-DTSTAMP:20261214T125645Z
+DTSTAMP:20261215T010443Z
 DTSTART:20261219T170000Z
 DTEND:20261219T210000Z
 SUMMARY:6º Meetup Virtual R_Ladies Salvador - R-Ladies Salvador
@@ -20,7 +20,7 @@ STATUS:CONFIRMED
 SEQUENCE:0
 END:VEVENTBEGIN:VEVENT
 UID:noreply@rladies.org
-DTSTAMP:20261214T125645Z
+DTSTAMP:20261215T010443Z
 DTSTART:20261216T160000Z
 DTEND:20261216T170000Z
 SUMMARY:Winter Get-together: Christmas Market - RLadies+ Vienna
@@ -33,7 +33,7 @@ STATUS:CONFIRMED
 SEQUENCE:0
 END:VEVENTBEGIN:VEVENT
 UID:noreply@rladies.org
-DTSTAMP:20261214T125645Z
+DTSTAMP:20261215T010443Z
 DTSTART:20261215T223000Z
 DTEND:20261216T003000Z
 SUMMARY:RLadies Albany Holiday Happy Hour - RLadies+ Albany
@@ -46,20 +46,7 @@ STATUS:CONFIRMED
 SEQUENCE:0
 END:VEVENTBEGIN:VEVENT
 UID:noreply@rladies.org
-DTSTAMP:20261214T125645Z
-DTSTART:20261215T010000Z
-DTEND:20261215T030000Z
-SUMMARY:Advent of Code Sharing Session - R-Ladies PDX
-DESCRIPTION:We'll be sharing our solutions to Advent of Code https://adventofcode.com this year - you are welcome to do one or more of the puzzles and share your solution or attempt at the event or hang out and see how others have solved things!\n\nMany of us have never participated in Advent of Code before, so some things to know:\n\- they start Dec 1\n\- the puzzles increase in difficulty each day\n\- they are designed to be solved in the programming language of your choice \- we suggest R of course\, but would love to see other solutions if that's what you want to do\!
-LOCATION:Lucky Labrador Public House, 7675 SW Capitol Hwy, Portland, OR 97219, USA, Portland, UNITED STATES OF AMERICA
-URL:https://www.meetup.com/rladies-pdx/events/317475568/
-ORGANIZER;CN=R-Ladies PDX:mailto:info@rladies.org
-CATEGORIES:RLadies+,R-Ladies PDX
-STATUS:CONFIRMED
-SEQUENCE:0
-END:VEVENTBEGIN:VEVENT
-UID:noreply@rladies.org
-DTSTAMP:20261214T125645Z
+DTSTAMP:20261215T010443Z
 DTSTART:20270120T160000Z
 DTEND:20270120T173000Z
 SUMMARY:Developing your data visualisation skills in ggplot2 - R-Ladies Abuja
