@@ -7,7 +7,7 @@ X-WR-CALNAME:RLadies+ Global Events
 X-WR-TIMEZONE:UTC
 X-WR-CALDESC:Upcoming RLadies+ events worldwideBEGIN:VEVENT
 UID:noreply@rladies.org
-DTSTAMP:20261218T005614Z
+DTSTAMP:20261218T125015Z
 DTSTART:20261219T170000Z
 DTEND:20261219T210000Z
 SUMMARY:6º Meetup Virtual R_Ladies Salvador - R-Ladies Salvador
@@ -20,20 +20,20 @@ STATUS:CONFIRMED
 SEQUENCE:0
 END:VEVENTBEGIN:VEVENT
 UID:noreply@rladies.org
-DTSTAMP:20261218T005614Z
-DTSTART:20261218T040000Z
-DTEND:20261218T050000Z
-SUMMARY:Understanding Poverty and Development: Global Challenge and the Kyrgyz Republic - R-Ladies Bishkek
-DESCRIPTION:семинар экономиста Всемирного банка в Кыргызстане на тему "Бедность и развитие: глобальные вызовы и опыт Кыргызской Республики"
-LOCATION:кыргызско-турецкий университет Манас кыр, Джал 29, университет Манас кампус, Bishkek, KYRGYZSTAN
-URL:https://www.meetup.com/rladies-bishkek/events/317846003/
-ORGANIZER;CN=R-Ladies Bishkek:mailto:info@rladies.org
-CATEGORIES:RLadies+,R-Ladies Bishkek
+DTSTAMP:20261218T125015Z
+DTSTART:20270209T010000Z
+DTEND:20270209T030000Z
+SUMMARY:Learning to use AI in Positron - R-Ladies PDX
+DESCRIPTION:Bring your laptops (as is becoming usual for us!) and let's play around with AI in Positron. You're going to want to download Positron ahead of time: https://positron.posit.co/download.html\n\nBring your questions about how to use AI! We may not all know how to use it yet, but we'll try some things and learn together.
+LOCATION:Steeplejack Brewing Company, 2400 NE Broadway, Portland, OR 97232, USA, Portland, UNITED STATES OF AMERICA
+URL:https://www.meetup.com/rladies-pdx/events/317868414/
+ORGANIZER;CN=R-Ladies PDX:mailto:info@rladies.org
+CATEGORIES:RLadies+,R-Ladies PDX
 STATUS:CONFIRMED
 SEQUENCE:0
 END:VEVENTBEGIN:VEVENT
 UID:noreply@rladies.org
-DTSTAMP:20261218T005614Z
+DTSTAMP:20261218T125015Z
 DTSTART:20270120T160000Z
 DTEND:20270120T173000Z
 SUMMARY:Developing your data visualisation skills in ggplot2 - R-Ladies Abuja
