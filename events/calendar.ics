@@ -7,7 +7,7 @@ X-WR-CALNAME:RLadies+ Global Events
 X-WR-TIMEZONE:UTC
 X-WR-CALDESC:Upcoming RLadies+ events worldwideBEGIN:VEVENT
 UID:noreply@rladies.org
-DTSTAMP:20261228T125302Z
+DTSTAMP:20261229T010717Z
 DTSTART:20270209T010000Z
 DTEND:20270209T030000Z
 SUMMARY:Learning to use AI in Positron - R-Ladies PDX
@@ -20,7 +20,7 @@ STATUS:CONFIRMED
 SEQUENCE:0
 END:VEVENTBEGIN:VEVENT
 UID:noreply@rladies.org
-DTSTAMP:20261228T125302Z
+DTSTAMP:20261229T010717Z
 DTSTART:20270120T160000Z
 DTEND:20270120T173000Z
 SUMMARY:Developing your data visualisation skills in ggplot2 - R-Ladies Abuja
@@ -29,6 +29,19 @@ LOCATION:Not announced
 URL:https://www.meetup.com/rladies-abuja/events/317123277/
 ORGANIZER;CN=R-Ladies Abuja:mailto:info@rladies.org
 CATEGORIES:RLadies+,R-Ladies Abuja
+STATUS:CONFIRMED
+SEQUENCE:0
+END:VEVENTBEGIN:VEVENT
+UID:noreply@rladies.org
+DTSTAMP:20261229T010717Z
+DTSTART:20270115T013000Z
+DTEND:20270115T033000Z
+SUMMARY:R-Ladies+ Corvallis: New Year, New R Skills - R-Ladies Corvallis
+DESCRIPTION:[R-Ladies](https://rladies.org/) is a worldwide organization whose mission is to promote gender diversity in the R community.\n\nJoin us for our first event of 2027! This is an informal event, held at The Plaza, for underrepresented minority genders in the R programming space (including but not limited to cis/trans women, trans men, non-binary, genderqueer, agender). We welcome seasoned, new, and aspiring R users.\n\nAt this event, we'll have a few R-Ladies share some R tips and tricks they use in their everyday work. You don't need to prepare anything to attend!\n\nAgenda:\n\n* 5:30-6 Set up and socialize\n* 6-7 New R Skills Demo\n* 7-7:30 Hang out and socialize\n\nFood and drinks are available at the Plaza for purchase. (Please no outside food or drink.)\n\nWe hope to see you there! Please reach out to the organizers if you have any questions at corvallis@rladies.org
+LOCATION:The Plaza, 425 SW Madison Ave, Corvallis, OR 97333, USA, Corvallis, UNITED STATES OF AMERICA
+URL:https://www.meetup.com/rladies-corvallis/events/317994983/
+ORGANIZER;CN=R-Ladies Corvallis:mailto:info@rladies.org
+CATEGORIES:RLadies+,R-Ladies Corvallis
 STATUS:CONFIRMED
 SEQUENCE:0
 END:VEVENT
